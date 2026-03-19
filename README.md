@@ -43,7 +43,7 @@ It allows users to perform CRUD operations (Create, Read, Update, Delete) on stu
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+   git clone https://github.com/Ramyadasari123/StudentManagementSystem.git
    ```
 
 2. Open the project in **Visual Studio**
